@@ -24,7 +24,7 @@ Distribution `tigr_updater` exposes `import updater` (portable names) and `impor
 
 ## Source ownership
 
-Ported from `self_update` (Rust, MIT, https://github.com/jaemk/self_update).
+Workflow modelled on `self_update` (Rust, MIT, https://github.com/jaemk/self_update).
 The Tigr implementation is an independent re-implementation of the same workflow.
 
 ## Dependencies
