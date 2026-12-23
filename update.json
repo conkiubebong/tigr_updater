@@ -12,10 +12,18 @@
       "sha256": "bb79beae825e7ad1810dd9e9e6c6112a225c2994fb30ca28e7e63a373214969b",
       "date": "2026-12-15",
       "dependencies": {
-        "tigr_fs": "v0.2.0",
         "tigr_http": "v0.4.0",
+        "tigr_net": "v0.3.0",
+        "tigr_fs": "v0.2.0",
+        "tigr_win32": "v0.2.0",
+        "tigr_compression": "v0.3.0",
+        "tigr_cookie": "v0.2.0",
+        "tigr_url": "v0.3.0",
         "tigr_json": "v0.4.0",
-        "tigr_sha256": "v0.4.0"
+        "tigr_sha256": "v0.4.0",
+        "tigr_deflate": "v0.3.0",
+        "tigr_base64": "v0.2.0",
+        "tigr_bytesutil": "v0.2.1"
       }
     }
   },
